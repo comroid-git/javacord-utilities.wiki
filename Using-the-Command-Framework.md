@@ -20,7 +20,7 @@ framework.registerCommands(StaticCommands.class.getMethod("staticMethod" /* defi
 ```
 
 Responding on Commands can be easily done by returning whatever you want to respond with. Take a look at the
- [Command annotation documentation](https://burdoto.github.io/javacord-utilities/) for information about what a command
+ [Command annotation documentation](https://burdoto.github.io/javacord-utilities/de/kaleidox/javacord/util/commands/Command.html) for information about what a command
  method can return, and what parameters are allowed.
  
 If a command method throws any exception, this exception is caught and rethrown as a `RuntimeException`.
